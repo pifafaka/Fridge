@@ -1,0 +1,2 @@
+# Frige
+Interactive recipe finder
